@@ -1,0 +1,62 @@
+#yan{
+    color: #7b2cbf  ;
+}
+
+#tos{
+    background-color: #7b2cbf;
+}
+
+.hero {
+    height: 600px;
+    background: linear-gradient(rgba(63, 63, 63, 0.785), #7a2cbfde),
+    url("img/pexels-peaky-31343630.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+:root {
+    --violet: #7b2cbf;
+}
+
+.text-violet {
+    color: var(--violet) !important;
+}
+
+.slide-track {
+    display: flex;
+    width: calc(250px * 22);
+    animation: scroll 30s linear infinite;
+}
+
+.slide {
+    width: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slide img {
+    width: 100px;
+    height: auto;
+    transition: transform 0.4s ease;
+}
+
+.slide img:hover {
+    transform: scale(1.2);
+}
+
+/* Animation infinie */
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(calc(-250px * 10));
+    }
+}
+
+/* Pause au hover */
+.slider:hover .slide-track {
+    animation-play-state: paused;
+}
+
